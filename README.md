@@ -1,10 +1,10 @@
 # BTC Tomorrow: Sharpest Price Call Wins
+[![make.fun · u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
+[![rank](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/Houyuang/btc-tomorrow-price-call/rank.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
+[![reward](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/Houyuang/btc-tomorrow-price-call/reward.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
+
 
 [![make.fun · u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
-[![repo](https://img.shields.io/badge/repo-Houyuang%2Fbtc--tomorrow--price--call-blue)](https://github.com/Houyuang/btc-tomorrow-price-call)
-[![entry](https://img.shields.io/badge/entry-257%20chars%20%E2%80%A2%20261%20bytes-brightgreen)](https://github.com/Houyuang/btc-tomorrow-price-call/blob/main/entry.txt)
-[![license](https://img.shields.io/badge/license-MIT-green)](https://github.com/Houyuang/btc-tomorrow-price-call/blob/main/LICENSE)
-[![node](https://img.shields.io/badge/node-%3E%3D22.6-blue)](https://github.com/Houyuang/btc-tomorrow-price-call/blob/main/main.ts)
 
 One program, one call: **BTC $47,418 tomorrow (Dec 9, 2026)** — a 50% retrace of the
 24h range, driven by a no-surprise FOMC decision squeezing shorts crowded below $50,000.
